@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="720" rx="36" fill="url(#bg)"/>
+  <text x="800" y="70" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial" font-size="38" font-weight="700">Automação Inteligente de Documentos Contábeis</text>
+  <text x="800" y="112" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial" font-size="21">Classificação, extração, análise e geração automática de relatórios</text>
+
+  <g filter="url(#shadow)">
+    <rect x="70" y="250" width="240" height="150" rx="24" fill="#ffffff"/>
+    <text x="190" y="305" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial" font-size="25" font-weight="700">Google Drive</text>
+    <text x="190" y="345" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial" font-size="18">Entrada de arquivos</text>
+    <text x="190" y="375" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Arial" font-size="16">XML · PDF · DOCX</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="390" y="250" width="240" height="150" rx="24" fill="#ffffff"/>
+    <text x="510" y="305" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial" font-size="25" font-weight="700">OpenAI</text>
+    <text x="510" y="345" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial" font-size="18">Classificação com IA</text>
+    <text x="510" y="375" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Arial" font-size="16">Tipo · confiança · motivo</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="710" y="205" width="300" height="240" rx="24" fill="#ffffff"/>
+    <text x="860" y="260" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial" font-size="25" font-weight="700">Roteamento no Make</text>
+    <text x="860" y="305" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial" font-size="18">DRE · Balanço · Balancete</text>
+    <text x="860" y="338" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial" font-size="18">IRPF · NF-e · CT-e</text>
+    <text x="860" y="371" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial" font-size="18">XML · SWOT</text>
+    <rect x="770" y="395" width="180" height="34" rx="17" fill="#ede9fe"/>
+    <text x="860" y="418" text-anchor="middle" fill="#6d28d9" font-family="Segoe UI, Arial" font-size="15" font-weight="700">Fluxos especializados</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1090" y="250" width="240" height="150" rx="24" fill="#ffffff"/>
+    <text x="1210" y="305" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial" font-size="25" font-weight="700">Análises</text>
+    <text x="1210" y="345" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial" font-size="18">Contábil · Fiscal</text>
+    <text x="1210" y="375" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Arial" font-size="16">Horizontal · Vertical · SWOT</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1370" y="250" width="170" height="150" rx="24" fill="#ffffff"/>
+    <text x="1455" y="305" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial" font-size="23" font-weight="700">Google Docs</text>
+    <text x="1455" y="345" text-anchor="middle" fill="#475569" font-family="Segoe UI, Arial" font-size="17">Relatório final</text>
+    <text x="1455" y="375" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Arial" font-size="15">Markdown → Documento</text>
+  </g>
+
+  <line x1="310" y1="325" x2="380" y2="325" stroke="#94a3b8" stroke-width="5" marker-end="url(#arrow)"/>
+  <line x1="630" y1="325" x2="700" y2="325" stroke="#94a3b8" stroke-width="5" marker-end="url(#arrow)"/>
+  <line x1="1010" y1="325" x2="1080" y2="325" stroke="#94a3b8" stroke-width="5" marker-end="url(#arrow)"/>
+  <line x1="1330" y1="325" x2="1360" y2="325" stroke="#94a3b8" stroke-width="5" marker-end="url(#arrow)"/>
+
+  <rect x="405" y="530" width="790" height="82" rx="20" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+  <text x="800" y="565" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial" font-size="20" font-weight="600">Pipeline completo: entrada → classificação → extração → análise → relatório</text>
+  <text x="800" y="595" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial" font-size="16">Orquestração multi-rota com dados estruturados em JSON e documentos formatados em Markdown</text>
+</svg>
